@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "khl-webcaster-scraper"
+version = "0.1.0"
+description = "Standalone scraper for public KHL Webcaster game data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31,<3"]
+
+[project.scripts]
+khl-scraper = "khl_scraper:main"
+
+[tool.setuptools]
+py-modules = ["khl_scraper"]
