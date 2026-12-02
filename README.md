@@ -30,7 +30,8 @@ The season is its end year (`2027` means 2026/27). Use `--stage playoff` for pla
 
 ## Source
 
-- KHL Webcaster API: <https://khl.api.webcaster.pro/api/khl_mobile/>
+- KHL Webcaster API: <https://khl.api.webcaster.pro/api/khl_mobile/data.json?locale=en>
 - Endpoint reference: <https://py.sportsdataverse.org/docs/khl/reference/khl_webcaster>
 
 Use the source website's terms and applicable data rights. This repository contains the scraper, not a redistributed copy of the source dataset.
+
